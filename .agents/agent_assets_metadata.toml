@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "ai1tN5YiTFTm5ZVY0butW"
+uri = "file://generated-artifacts/aws-proposal/Parallel-AWS-Calendar-Deployment-Proposal.pdf"
+type = "pdf"
+title = "Parallel AWS Calendar Deployment — Proposal"
+description = "Eight-page customer proposal branded with Adam Winchester’s website logo, Inter typography and navy, cyan and blue palette. Includes architecture, delivery stages, safeguards, acceptance criteria and rollback requirements."
+logical_id = "960c3e4f-6277-4774-8b22-23a65d26f44a"
+content_hash = "sha256:732793f28f4b869958866bcbf070fed8e35f2503e72752f514d2afece1fcbd56"
+size = 56105
+mtime_ms = 1792124518597
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:d7ac4a32-4b43-4a48-8cfa-4999ac205579/960c3e4f-6277-4774-8b22-23a65d26f44a/80b0621d-8111-4016-bc5a-a6c210c6219c"
+storage_version_token = "1792124564406800"
+content_type = "application/pdf"

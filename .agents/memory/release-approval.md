@@ -14,3 +14,9 @@ The customer is moving toward AWS through a customer-owned GitHub repository. Th
 **Why:** The user emphasised that continued Render operation is critical while AWS work is finalised and requested customer approval of the full plan before implementation.
 
 **How to apply:** Do not replace existing remotes, repoint Render branches or change live integration routing as part of AWS preparation. Keep AWS delivery isolated and require separate approval for production cutover. Describe customer-facing repository housekeeping as documentation and deployment-package cleanup.
+
+The user explicitly confirmed: “No — keep this at proposal stage”.
+
+**Why:** Customer approval of the proposed architecture and local implementation has not been granted.
+
+**How to apply:** Keep work proposal-only until explicit approval supersedes this instruction; task assignment alone is not implementation approval.
