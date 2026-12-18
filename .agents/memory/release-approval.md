@@ -20,3 +20,10 @@ The user explicitly confirmed: “No — keep this at proposal stage”.
 **Why:** Customer approval of the proposed architecture and local implementation has not been granted.
 
 **How to apply:** Keep work proposal-only until explicit approval supersedes this instruction; task assignment alone is not implementation approval.
+
+## CNS handover
+The user subsequently requested packaging the calendar for merging into the CNS application and serving it from there, with instructions for the receiving agent.
+
+**Why:** This is the user's current delivery direction, rather than an instruction to implement the earlier standalone AWS proposal.
+
+**How to apply:** Treat CNS's architecture as the integration target. A source handover does not authorise production cutover, infrastructure provisioning or changes to the existing Render calendar.

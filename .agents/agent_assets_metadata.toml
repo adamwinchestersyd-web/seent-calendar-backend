@@ -14,3 +14,31 @@ mtime_ms = 1792124518597
 storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:d7ac4a32-4b43-4a48-8cfa-4999ac205579/960c3e4f-6277-4774-8b22-23a65d26f44a/80b0621d-8111-4016-bc5a-a6c210c6219c"
 storage_version_token = "1792124564406800"
 content_type = "application/pdf"
+
+[[outputs]]
+id = "U_sn4SrzvmVT33zyQV91N"
+uri = "file://generated-artifacts/cns-handover/cns-calendar-handover.zip"
+type = "unspecified"
+title = "CNS calendar handover package"
+description = "Curated calendar source, integration guide, configuration template, tests and file checksums. No live records or credentials."
+logical_id = "33f37273-bbca-4a47-99ce-0d50332aaf29"
+content_hash = "sha256:cbeb8aab60a11e24fad016fad7236e909873bd7197be6679c84436ee1c147368"
+size = 81722
+mtime_ms = 1795339579622
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:d7ac4a32-4b43-4a48-8cfa-4999ac205579/33f37273-bbca-4a47-99ce-0d50332aaf29/66f68b57-4a6f-487f-8bd6-f9ae1aefbd35"
+storage_version_token = "1795339594157569"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "xhWXV5jeHjMcFGkhgJDci"
+uri = "file://generated-artifacts/cns-handover/AGENT_INSTRUCTIONS.md"
+type = "text"
+title = "Instructions for the CNS agent"
+description = "Integration steps, production safeguards, known limitations and acceptance checks."
+logical_id = "c654349d-5cdd-400d-8b21-b2c333a9d110"
+content_hash = "sha256:e62fc900b50b1399ebf82b863c01b25b2a2fd25f092c5561736ac3f4c5c34f50"
+size = 9553
+mtime_ms = 1795339579623
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:d7ac4a32-4b43-4a48-8cfa-4999ac205579/c654349d-5cdd-400d-8b21-b2c333a9d110/190ed7e2-4d49-4af2-933e-79add57ec14f"
+storage_version_token = "1795339595350455"
+content_type = "text/markdown"
